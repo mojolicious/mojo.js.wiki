@@ -13,6 +13,15 @@ Documentation created by out users goes here:
 
 * [[Placeholder Recipe]]
 
+## Example Applications
+
+* [WebSocket chat](https://github.com/mojolicious/mojo.js/blob/main/examples/chat.js)
+* [Blog](https://github.com/mojolicious/pg.js/tree/main/examples/blog)
+
+## Example Plugins
+
+* [EJS template engine](https://github.com/mojolicious/mojo-plugin-ejs)
+
 ## Support
 
 * [[Homepage|https://mojojs.org/]]
