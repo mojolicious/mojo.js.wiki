@@ -1,4 +1,4 @@
-# Welcome to the mojo.js Wiki!
+# Welcome to the mojo.js wiki!
 
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
 Don't forget to check out the [official tutorial and guides](https://mojojs.org/docs/) if you haven't already - they may answer most of your questions!
