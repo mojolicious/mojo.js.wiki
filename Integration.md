@@ -1,5 +1,3 @@
-# Integration
-
 [mojo.js](https://mojojs.org) is a MVC backend framework. While it is certainly possible to build highly complex
 websites with just this framework, modern web development often includes the use of a separate frontend framework
 for creating Single Page Applications (SPA). This page shows integration with other popular frameworks.
