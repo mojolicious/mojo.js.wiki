@@ -15,10 +15,12 @@ Documentation created by our users goes here:
 
 ## Example Applications
 
-* [WebSocket chat](https://github.com/mojolicious/mojo.js/blob/main/examples/chat.js)
-* [Blog](https://github.com/mojolicious/pg.js/tree/main/examples/blog)
+* [Chat](https://github.com/mojolicious/mojo.js/blob/main/examples/chat.js) (WebSockets)
+* [Blog](https://github.com/mojolicious/pg.js/tree/main/examples/blog) (MVC and PostgreSQL)
 
 ## Example Plugins
+
+Plugins ready for you to fork and use as foundation for new [NPM](https://npmjs.com/) releases.
 
 * [EJS template engine](https://github.com/mojolicious/mojo-plugin-ejs)
 
