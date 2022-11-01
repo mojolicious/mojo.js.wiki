@@ -22,8 +22,6 @@ Documentation created by our users goes here:
 
 Plugins ready for you to fork and use as foundation for new [NPM](https://npmjs.com/) releases.
 
-* [EJS template engine](https://github.com/mojolicious/mojo-plugin-ejs)
-
 ## Support
 
 * [[Homepage|https://mojojs.org/]]
