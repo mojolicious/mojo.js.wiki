@@ -9,7 +9,7 @@ The best point to start on working with mojo.js is by reading the official [[int
 
 ## Recipes
 
-Documentation created by out users goes here:
+Documentation created by our users goes here:
 
 * [[Placeholder Recipe]]
 
