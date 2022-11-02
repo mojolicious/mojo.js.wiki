@@ -9,6 +9,8 @@ The best point to start on working with mojo.js is by reading the official [[int
 
 ## Recipes
 
+Feel free to add more.
+
 * [Integration of VueJS + mojo.js using Vite](https://github.com/mojolicious/mojo.js/wiki/Integration#vuejs--mojojs-using-vite)
 * [Salted Password Encryption with argon2](https://github.com/mojolicious/mojo.js/wiki/Salted-Password-Encryption-with-argon2)
 
