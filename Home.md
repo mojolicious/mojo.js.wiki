@@ -22,7 +22,8 @@ Feel free to add more.
 
 ## Example Plugins
 
-* [EJS template engine](https://github.com/mojolicious/mojo-plugin-ejs)
+* [EJS template engine](https://github.com/mojolicious/mojo-plugin-ejs) (JavaScript)
+* [Nunjucks template engine](https://github.com/mojolicious/mojo-plugin-nunjucks) (TypeScript)
 
 ## Support
 
