@@ -65,8 +65,10 @@ export default defineConfig({
 Make the following changes to get VueJS to work effectively with mojo.js.
 
 ```
-import { defineConfig } from "vite";
-import vue from "@vitejs/plugin-vue";
+import { fileURLToPath, URL } from 'node:url'
+
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -74,7 +76,7 @@ export default defineConfig({
   plugins: [vue()],
   resolve: {
     alias: {
-      "@": fileURLToPath(new URL("./src", import.meta.url)),
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
   server: {
@@ -84,7 +86,7 @@ export default defineConfig({
       },
     }
   }
-});
+})
 ```
 
 ```base``` prepends ```/static/``` to all routes associated with Vue SPA. When VueJS is compiled for
